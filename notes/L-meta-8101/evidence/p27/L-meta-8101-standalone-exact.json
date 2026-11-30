@@ -1,0 +1,21 @@
+{
+  "label": "standalone-exact",
+  "finished": "2026-11-30T07:02:34+00:00",
+  "seconds": 278.843,
+  "rss_kib": 14127584,
+  "exit": 0,
+  "root": "ExactP27TenBeyondSixteen",
+  "axioms": {
+    "Cached8101.ExactP27TenBeyondSixteen.fromArchive": "propext, Classical.choice, Quot.sound",
+    "Cached8101.ExactP27TenBeyondSixteen.ten": "propext, Classical.choice, Quot.sound",
+    "Cached8101.ExactP27TenBeyondSixteen.eleven": "propext, Classical.choice, Quot.sound",
+    "Cached8101.ExactP27TenBeyondSixteen.squareAtSixteen": "propext, Classical.choice, Quot.sound",
+    "Cached8101.ExactP27TenBeyondSixteen.anyCrossing": "propext, Classical.choice, Quot.sound",
+    "Cached8101.ExactP27TenBeyondSixteen.projectionCount": "propext",
+    "Cached8101.ExactP27TenBeyondSixteen.seventeenSizes": "propext, Classical.choice, Quot.sound",
+    "Cached8101.ExactP27TenBeyondSixteen.squareOnlyAtSixteen": "propext, Classical.choice, Quot.sound",
+    "Cached8101.ExactP27TenBeyondSixteen.largerSquare": "propext, Classical.choice, Quot.sound"
+  },
+  "source_sha256": "20938335b93dd1715841b46c75f595f5663b2b38daa14aafbeac9813ef24b995",
+  "olean_sha256": "5e1b98e53c245cdd6a5f3a151b67c734e27e9a3f88e6f7e53d106ed948c47967"
+}

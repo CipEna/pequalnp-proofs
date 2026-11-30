@@ -1,0 +1,12 @@
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.feat.eq_1, P27SevenTenT010D10X1X4X1Checked.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.negLaw.eq_1, P27SevenTenT010D10X1X4X1Checked.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.feat.eq_1, P27SevenTenT010D9X1X3X3Checked.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.negLaw.eq_1, P27SevenTenT010D9X1X3X3Checked.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.feat.eq_1, P27SevenTenT010D9X1X4X2Checked.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.negLaw.eq_1, P27SevenTenT010D9X1X4X2Checked.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.feat.eq_1, P27SevenTenT010D9X2X3X2Checked.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.negLaw.eq_1, P27SevenTenT010D9X2X3X2Checked.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.feat.eq_1, P27SevenTenT010D9X2X4X1Checked.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.negLaw.eq_1, P27SevenTenT010D9X2X4X1Checked.
+Replaying 1037 new constants from 6 modules over P22FastScan,P22MeterPrices,P22PhysicalCase,P23AtomCatalogue,P23DiscountCase.
+Kernel accepted all 1027 logical declarations from 6 modules; 0 compiler-only helpers. Shared declarations compared: 10. Retained 6 input regions.

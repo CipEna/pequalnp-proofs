@@ -1,0 +1,32 @@
+{
+  "label": "P28VerifiedSquare-replay",
+  "finished": "2026-11-30T09:32:32+00:00",
+  "seconds": 12.536,
+  "rss_kib": 14091620,
+  "exit": 0,
+  "decls": 31,
+  "bases": [
+    "P27GlobalTenCut",
+    "P27SevenTenClosed",
+    "P27SquareCutK6P1Q1",
+    "P27SquareCutK6P1Q2",
+    "P27SquareCutK6P1Q3",
+    "P27SquareCutK7P2Q3",
+    "P27SquareCutK8P2Q2",
+    "P27SquareCutK8P2Q3",
+    "P27SquareCutK8P3Q3",
+    "P27SquareCutK9P3Q3",
+    "P28ExistingRowExclusions",
+    "P28KnownRowsK6",
+    "P28KnownRowsK7"
+  ],
+  "modules": [
+    "P28VerifiedSquare"
+  ],
+  "oleans": {
+    "P28VerifiedSquare": "d1b13e51827914fed80800ec2da5110716e283677733775daa81fc586fef968d"
+  },
+  "source_sha256": {
+    "P28VerifiedSquare": "71a5dd500f3c7e2b221dc3e84f2b2878c25aa5d99c3e2b5170c038f3aefa02fb"
+  }
+}

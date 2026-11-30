@@ -1,0 +1,141 @@
+{
+  "label": "batch-103",
+  "finished": "2026-11-30T06:14:32+00:00",
+  "seconds": 220.636,
+  "rss_kib": 15086680,
+  "exit": 0,
+  "modules": [
+    "P27SevenTenT001D8X5X3X0Checked",
+    "P27SevenTenT001D9X3X3X1Checked",
+    "P27SevenTenT001D9X4X2X1Checked",
+    "P27SevenTenT001D9X4X3X0Checked",
+    "P27SevenTenT001D9X5X2X0Checked",
+    "P27SevenTenT010D8X2X5X1Checked",
+    "P27SevenTenT001D10X2X1X3Checked",
+    "P27SevenTenT001D10X3X1X2Checked"
+  ],
+  "bases": [
+    "P22FastScan",
+    "P22MeterPrices",
+    "P22PhysicalCase",
+    "P23AtomCatalogue",
+    "P23DiscountCase"
+  ],
+  "row_endpoints": [
+    [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        8,
+        5,
+        3,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        9,
+        3,
+        3,
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        9,
+        4,
+        2,
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        9,
+        4,
+        3,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        9,
+        5,
+        2,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        10,
+        2,
+        1,
+        3
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        10,
+        3,
+        1,
+        2
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        8,
+        2,
+        5,
+        1
+      ]
+    ]
+  ],
+  "decls": 940,
+  "oleans": {
+    "P27SevenTenT001D8X5X3X0Checked": "9ff5221babfe021bb7527accb96ed593dd19884997fec5aa8f05d554729c0009",
+    "P27SevenTenT001D9X3X3X1Checked": "00e6a609acdcc94acbea631c252d7708eedd9b0c0364508ab9f52c75b02bd5e0",
+    "P27SevenTenT001D9X4X2X1Checked": "11bef965641c553936b2eb12daf9e40b2fb5fff6e681440d5366b55c0ae4c3df",
+    "P27SevenTenT001D9X4X3X0Checked": "71d953b030b64ab9196806b991a837956dd63f6abef8daa1637b456c21d0954c",
+    "P27SevenTenT001D9X5X2X0Checked": "33c70b7be88b1a38afca89c8d456dd20f8a903f325023c1c37f62fb1e3a49cc2",
+    "P27SevenTenT010D8X2X5X1Checked": "64291426902d631d35ef47a755e85e52eb5a169a0f37c002a64e075ccc468c60",
+    "P27SevenTenT001D10X2X1X3Checked": "6df29275dc452d128dfeb60210d804ee1eee7ba0e813c570655f0b55b9b14d22",
+    "P27SevenTenT001D10X3X1X2Checked": "c0771cd97d19cb943808ace59b60068d5b44e7675fbe4b587a1d6cdbdfd857dd"
+  }
+}

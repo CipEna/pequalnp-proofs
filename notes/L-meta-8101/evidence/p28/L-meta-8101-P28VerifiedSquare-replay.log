@@ -1,0 +1,2 @@
+Replaying 31 new constants from 1 modules over P27GlobalTenCut,P27SevenTenClosed,P27SquareCutK6P1Q1,P27SquareCutK6P1Q2,P27SquareCutK6P1Q3,P27SquareCutK7P2Q3,P27SquareCutK8P2Q2,P27SquareCutK8P2Q3,P27SquareCutK8P3Q3,P27SquareCutK9P3Q3,P28ExistingRowExclusions,P28KnownRowsK6,P28KnownRowsK7.
+Kernel accepted all 31 logical declarations from 1 modules; 0 compiler-only helpers. Shared declarations compared: 0. Retained 1 input regions.

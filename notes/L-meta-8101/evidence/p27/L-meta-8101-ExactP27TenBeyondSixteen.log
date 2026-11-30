@@ -1,0 +1,10 @@
+'Cached8101.ExactP27TenBeyondSixteen.fromArchive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cached8101.ExactP27TenBeyondSixteen.ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cached8101.ExactP27TenBeyondSixteen.eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cached8101.ExactP27TenBeyondSixteen.squareAtSixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cached8101.ExactP27TenBeyondSixteen.anyCrossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cached8101.ExactP27TenBeyondSixteen.projectionTable' does not depend on any axioms
+'Cached8101.ExactP27TenBeyondSixteen.projectionCount' depends on axioms: [propext]
+'Cached8101.ExactP27TenBeyondSixteen.seventeenSizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cached8101.ExactP27TenBeyondSixteen.squareOnlyAtSixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cached8101.ExactP27TenBeyondSixteen.largerSquare' depends on axioms: [propext, Classical.choice, Quot.sound]

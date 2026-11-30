@@ -1,0 +1,26 @@
+{
+  "label": "P27SquareCutK6P1Q1-replay",
+  "finished": "2026-11-30T08:08:48+00:00",
+  "seconds": 443.43,
+  "rss_kib": 14412856,
+  "exit": 0,
+  "decls": 573,
+  "bases": [
+    "P11Cover",
+    "P15MarkerCoverage",
+    "P15TypeCoverage",
+    "P21FamiliesFinalCompanion",
+    "P22Apply",
+    "P22ClearFringeCover",
+    "P24ThresholdCase"
+  ],
+  "modules": [
+    "P27SquareCutK6P1Q1"
+  ],
+  "oleans": {
+    "P27SquareCutK6P1Q1": "2208d8292331b3182000badd7639d497fd2266fed9b7695440b84304b6e9846f"
+  },
+  "source_sha256": {
+    "P27SquareCutK6P1Q1": "5bf591c66790c0acf3c91227538b7597cafc63af1850652097d3c07dc17a89b1"
+  }
+}

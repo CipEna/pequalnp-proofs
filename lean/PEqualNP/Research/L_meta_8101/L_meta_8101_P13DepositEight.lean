@@ -1,0 +1,347 @@
+import PEqualNP.Research.L_meta_8101.L_meta_8101_P12QuadCheck
+namespace Cached8101.Cross.BlockBudget.Deposit8A8
+set_option maxHeartbeats 80000000
+set_option maxRecDepth 150000
+def v0 (o:Nat) : Nat := [1,1,1,1,1,1,1].getD o 0
+def p0 : Nat→Nat→Nat
+  | 0 => v0
+  | 1 => v0
+  | 2 => v0
+  | 3 => v0
+  | 4 => v0
+  | 5 => v0
+  | 6 => v0
+  | 7 => v0
+  | 8 => v0
+  | 9 => v0
+  | 10 => v0
+  | 11 => v0
+  | 12 => v0
+  | 13 => v0
+  | 14 => v0
+  | 15 => v0
+  | _ => fun _=>0
+def v1 (o:Nat) : Nat := [0,0,0,0,0,0,0].getD o 0
+def p1 : Nat→Nat→Nat
+  | 0 => v1
+  | 1 => v1
+  | 2 => v1
+  | 3 => v1
+  | 4 => v1
+  | 5 => v1
+  | 6 => v1
+  | 7 => v1
+  | 8 => v1
+  | 9 => v1
+  | 10 => v1
+  | 11 => v1
+  | 12 => v1
+  | 13 => v1
+  | 14 => v1
+  | 15 => v1
+  | _ => fun _=>0
+def s0 : Nat→Nat→Nat→Nat
+  | 0 => p0
+  | 1 => p1
+  | 2 => p1
+  | 3 => p1
+  | 4 => p1
+  | 5 => p1
+  | 6 => p1
+  | 7 => p1
+  | 8 => p1
+  | _ => fun _ _=>0
+def v2 (o:Nat) : Nat := [1,8,13,16,16,16,16].getD o 0
+def p2 : Nat→Nat→Nat
+  | 0 => v2
+  | 1 => v2
+  | 2 => v2
+  | 3 => v2
+  | 4 => v2
+  | 5 => v2
+  | 6 => v2
+  | 7 => v2
+  | 8 => v2
+  | 9 => v2
+  | 10 => v2
+  | 11 => v2
+  | 12 => v2
+  | 13 => v2
+  | 14 => v2
+  | 15 => v2
+  | _ => fun _=>0
+def v3 (o:Nat) : Nat := [1,2,3,4,4,4,4].getD o 0
+def v4 (o:Nat) : Nat := [1,3,5,7,7,7,7].getD o 0
+def v5 (o:Nat) : Nat := [1,4,7,10,10,10,10].getD o 0
+def v6 (o:Nat) : Nat := [1,5,9,13,13,13,13].getD o 0
+def p3 : Nat→Nat→Nat
+  | 0 => v3
+  | 1 => v4
+  | 2 => v5
+  | 3 => v6
+  | 4 => v6
+  | 5 => v6
+  | 6 => v6
+  | 7 => v6
+  | 8 => v6
+  | 9 => v6
+  | 10 => v6
+  | 11 => v6
+  | 12 => v6
+  | 13 => v6
+  | 14 => v6
+  | 15 => v6
+  | _ => fun _=>0
+def p4 : Nat→Nat→Nat
+  | 0 => v1
+  | 1 => v1
+  | 2 => v4
+  | 3 => v4
+  | 4 => v5
+  | 5 => v5
+  | 6 => v5
+  | 7 => v5
+  | 8 => v5
+  | 9 => v5
+  | 10 => v5
+  | 11 => v5
+  | 12 => v5
+  | 13 => v5
+  | 14 => v5
+  | 15 => v5
+  | _ => fun _=>0
+def p5 : Nat→Nat→Nat
+  | 0 => v1
+  | 1 => v1
+  | 2 => v1
+  | 3 => v1
+  | 4 => v1
+  | 5 => v1
+  | 6 => v5
+  | 7 => v5
+  | 8 => v5
+  | 9 => v5
+  | 10 => v5
+  | 11 => v5
+  | 12 => v5
+  | 13 => v5
+  | 14 => v5
+  | 15 => v5
+  | _ => fun _=>0
+def s1 : Nat→Nat→Nat→Nat
+  | 0 => p2
+  | 1 => p3
+  | 2 => p4
+  | 3 => p5
+  | 4 => p1
+  | 5 => p1
+  | 6 => p1
+  | 7 => p1
+  | 8 => p1
+  | _ => fun _ _=>0
+def v7 (o:Nat) : Nat := [1,8,15,20,25,28,31].getD o 0
+def p6 : Nat→Nat→Nat
+  | 0 => v7
+  | 1 => v7
+  | 2 => v7
+  | 3 => v7
+  | 4 => v7
+  | 5 => v7
+  | 6 => v7
+  | 7 => v7
+  | 8 => v7
+  | 9 => v7
+  | 10 => v7
+  | 11 => v7
+  | 12 => v7
+  | 13 => v7
+  | 14 => v7
+  | 15 => v7
+  | _ => fun _=>0
+def v8 (o:Nat) : Nat := [1,8,13,16,17,18,19].getD o 0
+def v9 (o:Nat) : Nat := [1,8,13,16,18,20,22].getD o 0
+def v10 (o:Nat) : Nat := [1,8,13,16,19,22,25].getD o 0
+def v11 (o:Nat) : Nat := [1,8,13,17,21,25,28].getD o 0
+def p7 : Nat→Nat→Nat
+  | 0 => v8
+  | 1 => v9
+  | 2 => v10
+  | 3 => v11
+  | 4 => v11
+  | 5 => v11
+  | 6 => v11
+  | 7 => v11
+  | 8 => v11
+  | 9 => v11
+  | 10 => v11
+  | 11 => v11
+  | 12 => v11
+  | 13 => v11
+  | 14 => v11
+  | 15 => v11
+  | _ => fun _=>0
+def v12 (o:Nat) : Nat := [1,2,3,4,5,6,7].getD o 0
+def v13 (o:Nat) : Nat := [1,3,5,7,8,9,10].getD o 0
+def p8 : Nat→Nat→Nat
+  | 0 => v12
+  | 1 => v13
+  | 2 => v9
+  | 3 => v9
+  | 4 => v10
+  | 5 => v10
+  | 6 => v10
+  | 7 => v10
+  | 8 => v10
+  | 9 => v10
+  | 10 => v10
+  | 11 => v10
+  | 12 => v10
+  | 13 => v10
+  | 14 => v10
+  | 15 => v10
+  | _ => fun _=>0
+def v14 (o:Nat) : Nat := [1,3,5,7,9,11,13].getD o 0
+def v15 (o:Nat) : Nat := [1,4,7,10,12,14,16].getD o 0
+def v16 (o:Nat) : Nat := [1,5,9,13,15,17,19].getD o 0
+def p9 : Nat→Nat→Nat
+  | 0 => v1
+  | 1 => v1
+  | 2 => v13
+  | 3 => v14
+  | 4 => v15
+  | 5 => v16
+  | 6 => v10
+  | 7 => v10
+  | 8 => v10
+  | 9 => v10
+  | 10 => v10
+  | 11 => v10
+  | 12 => v10
+  | 13 => v10
+  | 14 => v10
+  | 15 => v10
+  | _ => fun _=>0
+def v17 (o:Nat) : Nat := [1,4,7,10,13,16,19].getD o 0
+def v18 (o:Nat) : Nat := [1,5,9,13,16,19,22].getD o 0
+def p10 : Nat→Nat→Nat
+  | 0 => v1
+  | 1 => v1
+  | 2 => v1
+  | 3 => v1
+  | 4 => v14
+  | 5 => v14
+  | 6 => v15
+  | 7 => v15
+  | 8 => v17
+  | 9 => v18
+  | 10 => v18
+  | 11 => v18
+  | 12 => v18
+  | 13 => v18
+  | 14 => v18
+  | 15 => v18
+  | _ => fun _=>0
+def p11 : Nat→Nat→Nat
+  | 0 => v1
+  | 1 => v1
+  | 2 => v1
+  | 3 => v1
+  | 4 => v1
+  | 5 => v1
+  | 6 => v1
+  | 7 => v1
+  | 8 => v15
+  | 9 => v15
+  | 10 => v17
+  | 11 => v17
+  | 12 => v17
+  | 13 => v17
+  | 14 => v17
+  | 15 => v17
+  | _ => fun _=>0
+def p12 : Nat→Nat→Nat
+  | 0 => v1
+  | 1 => v1
+  | 2 => v1
+  | 3 => v1
+  | 4 => v1
+  | 5 => v1
+  | 6 => v1
+  | 7 => v1
+  | 8 => v1
+  | 9 => v1
+  | 10 => v1
+  | 11 => v1
+  | 12 => v17
+  | 13 => v17
+  | 14 => v17
+  | 15 => v17
+  | _ => fun _=>0
+def s2 : Nat→Nat→Nat→Nat
+  | 0 => p6
+  | 1 => p7
+  | 2 => p8
+  | 3 => p9
+  | 4 => p10
+  | 5 => p11
+  | 6 => p12
+  | 7 => p1
+  | 8 => p1
+  | _ => fun _ _=>0
+def bound : Bank
+  | 0 => s0
+  | 1 => s1
+  | 2 => s2
+  | _=>fun _ _ _=>0
+def At (h:Nat) : Prop := ∀n:Fin (min 3 h+1),∀o:Fin (min 3 (8-h)+1),Deposit 8 8 3 n h o → en n h≤15 → o.val≤6 → ∀j:Fin 2,∀v:Fin (8-n.val+1),∀e:Fin (15-en n h+1),∀b:Fin (6-o.val+1),0<bound j v e b → bound j v e b+h*o.val≤bound (j.val+1) (v.val+n.val) (e.val+en n h) (b.val+o.val)
+instance (h:Nat):Decidable (At h):=by unfold At; infer_instance
+
+end Cached8101.Cross.BlockBudget.Deposit8A8
+
+namespace Cached8101.Cross.BlockBudget.Deposit8A8
+set_option maxHeartbeats 80000000
+set_option maxRecDepth 150000
+theorem h0 : At 0:=by decide +kernel
+theorem h1 : At 1:=by decide +kernel
+theorem h2 : At 2:=by decide +kernel
+
+end Cached8101.Cross.BlockBudget.Deposit8A8
+
+namespace Cached8101.Cross.BlockBudget.Deposit8A8
+set_option maxHeartbeats 80000000
+set_option maxRecDepth 150000
+theorem h3 : At 3:=by decide +kernel
+theorem h4 : At 4:=by decide +kernel
+theorem h5 : At 5:=by decide +kernel
+
+end Cached8101.Cross.BlockBudget.Deposit8A8
+
+namespace Cached8101.Cross.BlockBudget.Deposit8A8
+set_option maxHeartbeats 80000000
+set_option maxRecDepth 150000
+theorem h6 : At 6:=by decide +kernel
+theorem h7 : At 7:=by decide +kernel
+theorem h8 : At 8:=by decide +kernel
+
+end Cached8101.Cross.BlockBudget.Deposit8A8
+
+namespace Cached8101.Cross.BlockBudget.Deposit8A8
+set_option maxHeartbeats 80000000
+set_option maxRecDepth 150000
+theorem checked : BankOK bound 8 8 3 2 15 6:=by
+  constructor
+  · decide +kernel
+  · intro h; change At h.val; fin_cases h
+    · exact h0
+    · exact h1
+    · exact h2
+    · exact h3
+    · exact h4
+    · exact h5
+    · exact h6
+    · exact h7
+    · exact h8
+theorem mono : ∀z:Fin 16,∀o:Fin 7,BankMon bound 2 8 z o:=by decide +kernel
+
+end Cached8101.Cross.BlockBudget.Deposit8A8
+

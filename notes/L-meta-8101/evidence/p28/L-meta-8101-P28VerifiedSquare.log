@@ -1,0 +1,15 @@
+'Cached8101.Cross.BlockBudget.Front21.P28VerifiedSquare.counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cached8101.Cross.BlockBudget.Front21.P28VerifiedSquare.residual6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cached8101.Cross.BlockBudget.Front21.P28VerifiedSquare.residual7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cached8101.Cross.BlockBudget.Front21.P28VerifiedSquare.bothOrientations6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Cached8101.Cross.BlockBudget.Front21.P28VerifiedSquare.bothOrientations7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

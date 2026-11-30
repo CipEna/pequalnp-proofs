@@ -1,0 +1,27 @@
+import PEqualNP.Research.L_meta_8101.L_meta_8101_P11BankA9Data
+import PEqualNP.Research.L_meta_8101.L_meta_8101_P15SeparatedProfile
+namespace Cached8101.Cross.BlockBudget.P15Projected07
+set_option maxHeartbeats 50000000
+set_option maxRecDepth 120000
+theorem row0:Projected.clearAt BankA9.bound 9 7 2 1 ⟨9,2,2,1⟩ 0:=by decide +kernel
+theorem row1:Projected.clearAt BankA9.bound 9 7 2 1 ⟨9,2,2,1⟩ 1:=by decide +kernel
+theorem row2:Projected.clearAt BankA9.bound 9 7 2 1 ⟨9,2,2,1⟩ 2:=by decide +kernel
+theorem row3:Projected.clearAt BankA9.bound 9 7 2 1 ⟨9,2,2,1⟩ 3:=by decide +kernel
+theorem row4:Projected.clearAt BankA9.bound 9 7 2 1 ⟨9,2,2,1⟩ 4:=by decide +kernel
+theorem row5:Projected.clearAt BankA9.bound 9 7 2 1 ⟨9,2,2,1⟩ 5:=by decide +kernel
+theorem row6:Projected.clearAt BankA9.bound 9 7 2 1 ⟨9,2,2,1⟩ 6:=by decide +kernel
+theorem row7:Projected.clearAt BankA9.bound 9 7 2 1 ⟨9,2,2,1⟩ 7:=by decide +kernel
+theorem checked : ¬SmallProfile BankA9.bound 9 7 2 2 1 ⟨9,2,2,1⟩:=by
+  apply Projected.exclude
+  intro h
+  fin_cases h
+  · exact row0
+  · exact row1
+  · exact row2
+  · exact row3
+  · exact row4
+  · exact row5
+  · exact row6
+  · exact row7
+end Cached8101.Cross.BlockBudget.P15Projected07
+#print axioms Cached8101.Cross.BlockBudget.P15Projected07.checked

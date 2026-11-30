@@ -1,0 +1,16 @@
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.feat.eq_1, P27SevenTenT001D12X1X2X1Checked.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.negLaw.eq_1, P27SevenTenT001D12X1X2X1Checked.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.feat.eq_1, P27SevenTenT001D12X2X1X1Checked.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.negLaw.eq_1, P27SevenTenT001D12X2X1X1Checked.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.feat.eq_1, P27SevenTenT001D12X3X1X0Checked.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.negLaw.eq_1, P27SevenTenT001D12X3X1X0Checked.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.feat.eq_1, P27SevenTenT001D13X1X1X1Checked.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.negLaw.eq_1, P27SevenTenT001D13X1X1X1Checked.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.feat.eq_1, P27SevenTenT001D8X4X2X2Checked.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.negLaw.eq_1, P27SevenTenT001D8X4X2X2Checked.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.feat.eq_1, P27SevenTenT001D8X4X3X1Checked.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.negLaw.eq_1, P27SevenTenT001D8X4X3X1Checked.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.feat.eq_1, P27SevenTenT001D8X5X2X1Checked.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.negLaw.eq_1, P27SevenTenT001D8X5X2X1Checked.
+Replaying 822 new constants from 8 modules over P22FastScan,P22MeterPrices,P22PhysicalCase,P23AtomCatalogue,P23DiscountCase.
+Kernel accepted all 808 logical declarations from 8 modules; 0 compiler-only helpers. Shared declarations compared: 14. Retained 8 input regions.

@@ -1,0 +1,34 @@
+import PEqualNP.Research.L_meta_8101.L_meta_8101_P17SmallCert
+namespace Cached8101.Cross.BlockBudget.SqCert17
+def wanted (r s:Ba):Prop:=(r=⟨2,2,1⟩ ∧ s=⟨4,1,0⟩) ∨ (s=⟨2,2,1⟩ ∧ r=⟨4,1,0⟩)
+instance (r s):Decidable (wanted r s):=by unfold wanted;infer_instance
+def backNamed (k:Nat) (D:Caps) (B:Nat→Nat→List Ba) (q:Key):Bool:=
+  let (h,v,j,w,m):=q
+  (B h v).all fun r=>(B j w).all fun s=>(B m 0).all fun l=>decide (balanced k D r s l → wanted r s)
+/-- A finite primary projection and tagged/fringe backup test on the very same three operands. -/
+theorem named {k mode D P M ks B}
+    (pureOK:∀r:Item,Five17.Valid k (9-k) D r → pr r∈P)
+    (mixOK:∀r:Item,Five17.Valid k 0 D r → (mode=0 → r=zero) → pr r∈M)
+    (backOK:∀h:Fin (k+1),∀v:Fin (9-k+1),∀t g:Fin (h.val+1),∀b:Fin (v.val+1),
+      clear D 5 5 h v t g b → (⟨t,g,b⟩:Ba)∈B h v)
+    (pc:primCheck k mode D P M ks=true) (bc:ks.all (backNamed k D B)=true)
+    {r s l:Item} (rr:Five17.Valid k (9-k) D r) (ss:Five17.Valid k (9-k) D s) (ll:Five17.Valid k 0 D l)
+    (nil:mode=0 → l=zero) (fit:Fits SquareBank17.bound 9 k (9-k) mode D r s l)
+    (tag:Five17.TagFit SquareBank17.bound k (9-k) mode D r s l):wanted (ba r) (ba s):=by
+  obtain ⟨tot,n,h,v,g,b,e,x,z,w,dem⟩:=fit
+  have good:primaryFit k mode D (pr r) (pr s) (pr l):=⟨n,h,v,e,x,dem,tag⟩
+  have p:=(List.all_eq_true.mp pc) _ (pureOK r rr)
+  have q:=(List.all_eq_true.mp p) _ (pureOK s ss)
+  have key' := of_decide_eq_true ((List.all_eq_true.mp q) _ (mixOK l ll nil)) good
+  have step:=(List.all_eq_true.mp bc) _ key'
+  have hold {i:Item} {u} (live:Five17.Valid k u D i) (lim:u≤9-k):ba i∈B i.h i.v:=by
+    obtain ⟨hk,vu,_,th,gh,bv,_,cl⟩:=live
+    exact backOK ⟨_,Nat.lt_succ_of_le hk⟩ ⟨_,Nat.lt_succ_of_le (vu.trans lim)⟩ ⟨_,Nat.lt_succ_of_le th⟩
+      ⟨_,Nat.lt_succ_of_le gh⟩ ⟨_,Nat.lt_succ_of_le bv⟩ cl
+  have lr:=hold ll (Nat.zero_le _)
+  have lv:l.v=0:=Nat.eq_zero_of_le_zero ll.2.1
+  rw [lv] at lr
+  have hr:=(List.all_eq_true.mp step) _ (hold rr le_rfl)
+  have hs:=(List.all_eq_true.mp hr) _ (hold ss le_rfl)
+  exact of_decide_eq_true ((List.all_eq_true.mp hs) _ lr) ⟨tot,g,b,z,w⟩
+end Cached8101.Cross.BlockBudget.SqCert17

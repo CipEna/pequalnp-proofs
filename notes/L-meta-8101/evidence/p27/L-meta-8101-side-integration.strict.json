@@ -1,0 +1,64 @@
+{
+  "label": "side-integration-recheck",
+  "finished": "2026-11-30T07:14:08+00:00",
+  "seconds": 161.081,
+  "rss_kib": 13923992,
+  "exit": 0,
+  "modules": [
+    "P27EdgeEnergy",
+    "P27SectorUpper",
+    "P27SparseLower",
+    "P27UniformBudget",
+    "P27GlobalTenCut",
+    "P27SparseUpper",
+    "P27SparseBudget",
+    "P27SquareCutK9P3Q3",
+    "P27SquareCutK8P2Q3",
+    "P27SquareCutK6P1Q3"
+  ],
+  "decls": 435,
+  "compiler_only_helpers": [
+    "Cached8101.Cross.SparseEnergy.bestWith._unsafe_rec"
+  ],
+  "bases": [
+    "P10ProfileCounts",
+    "P11Cover",
+    "P15MarkerCoverage",
+    "P15TypeCoverage",
+    "P21ActualRows",
+    "P21FamiliesFinalCompanion",
+    "P22Apply",
+    "P22ClearFringeCover",
+    "P22FastScan",
+    "P22MeterPrices",
+    "P23AtomCatalogue",
+    "P23DiscountCase",
+    "P24ThresholdCase",
+    "P7CrossMoments",
+    "TagBackupDestinations"
+  ],
+  "source_sha256": {
+    "P27EdgeEnergy": "6ded6015d0e076f36318fd5d9727c39b577ca388de64e49e40f5bf6430b8e628",
+    "P27SectorUpper": "193b0c7fb8cce8de23a46d70126e3111249c56ec663485df19f479fe7840818e",
+    "P27SparseLower": "5e25c6a1e75a011c8af186eaa6b8a0bc17dbe78a3989fc3413163fe83c47dc84",
+    "P27UniformBudget": "7746459c193bce75b7e218a18433f681fc4322ff99756c1ff2ac29bdb726dd04",
+    "P27GlobalTenCut": "6491f898fef8b5633ed1734c06b3afedc6d99234f4bd284f1f68d746c33734e5",
+    "P27SparseUpper": "717c5f1b575aac0dc1c5d09117bfb011a265a25f9b50276a0b43a3889437f667",
+    "P27SparseBudget": "b039d87147bd8e623065bb076fd7d2e8318727f80c149e9f55e2e01ff21f2ff7",
+    "P27SquareCutK9P3Q3": "bb171ef016bc88ec90a5eacfe71cc49629b09fcda725bf946591daac71d7794e",
+    "P27SquareCutK8P2Q3": "f9134c308a4b8bd72942f1ada2db8f5aef06954c010e6d22f4f224d8937bb82f",
+    "P27SquareCutK6P1Q3": "8aac1c0385f2f3478435df7838cdc854d12accb056e5f0ab7bce0264c3211f23"
+  },
+  "oleans": {
+    "P27EdgeEnergy": "930204a9e5e263112e80b5f5be4903772b88f57bd3b8987cb3f7976f07934d59",
+    "P27SectorUpper": "8a6630d10457bd3dd95833e3835243cfa918aa68239ce4f6fe04e972a3113569",
+    "P27SparseLower": "6f338e2f318755a46e217e09066d3622df8ab07cd3f8b93804a1f496403e7617",
+    "P27UniformBudget": "17a2e1dcd1232c0b99ff77485e133151870db86b818eb4dc51e76905dd5ed9fd",
+    "P27GlobalTenCut": "8d45f0854c983c1b24a2e4471defbec7fcb2b9908af428a2e9eca7d5ef8314d3",
+    "P27SparseUpper": "7a957390f0944c53a3d0c8a08fb05f7bffd9067a98b5ceea6885a03cd2632b48",
+    "P27SparseBudget": "5bcfcef686fce52dfdaa399544b7f35ce0b96a99cc54a9f658924452d1202d6b",
+    "P27SquareCutK9P3Q3": "211607a552276c89f345a896838327fd56c3e71a83239f9681225f2a0c7b1019",
+    "P27SquareCutK8P2Q3": "d0fa831cd6dcbf1b3a3e0e42d732d798a4566abbb2d3f247ff5ff08b6ca34615",
+    "P27SquareCutK6P1Q3": "a1082a6fd2cf869d96355461f353b0843f81de7715561764d19f45182de3ef00"
+  }
+}

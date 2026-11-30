@@ -1,0 +1,102 @@
+import PEqualNP.Research.L_meta_8101.L_meta_8101_SevenInput
+import PEqualNP.Research.L_meta_8101.L_meta_8101_SevenQueryModel
+
+namespace Cached8101.SevenCore
+
+set_option maxRecDepth 16000
+
+def valuation (m : Model) (n : Nat) : Prop := match n with
+  | 1 => m.edge 0 0
+  | 2 => m.edge 0 1
+  | 3 => m.edge 0 2
+  | 4 => m.edge 0 3
+  | 5 => m.edge 0 4
+  | 6 => m.edge 0 5
+  | 7 => m.edge 0 6
+  | 8 => m.edge 1 0
+  | 9 => m.edge 1 1
+  | 10 => m.edge 1 2
+  | 11 => m.edge 1 3
+  | 12 => m.edge 1 4
+  | 13 => m.edge 1 5
+  | 14 => m.edge 1 6
+  | 15 => m.edge 2 0
+  | 16 => m.edge 2 1
+  | 17 => m.edge 2 2
+  | 18 => m.edge 2 3
+  | 19 => m.edge 2 4
+  | 20 => m.edge 2 5
+  | 21 => m.edge 2 6
+  | 22 => m.edge 3 0
+  | 23 => m.edge 3 1
+  | 24 => m.edge 3 2
+  | 25 => m.edge 3 3
+  | 26 => m.edge 3 4
+  | 27 => m.edge 3 5
+  | 28 => m.edge 3 6
+  | 29 => m.edge 4 0
+  | 30 => m.edge 4 1
+  | 31 => m.edge 4 2
+  | 32 => m.edge 4 3
+  | 33 => m.edge 4 4
+  | 34 => m.edge 4 5
+  | 35 => m.edge 4 6
+  | 36 => m.edge 5 0
+  | 37 => m.edge 5 1
+  | 38 => m.edge 5 2
+  | 39 => m.edge 5 3
+  | 40 => m.edge 5 4
+  | 41 => m.edge 5 5
+  | 42 => m.edge 5 6
+  | 43 => m.edge 6 0
+  | 44 => m.edge 6 1
+  | 45 => m.edge 6 2
+  | 46 => m.edge 6 3
+  | 47 => m.edge 6 4
+  | 48 => m.edge 6 5
+  | 49 => m.edge 6 6
+  | 50 => m.pc 0 0
+  | 51 => m.pc 0 1
+  | 52 => m.pc 0 2
+  | 53 => m.pc 0 3
+  | 54 => m.pc 0 4
+  | 55 => m.pc 0 5
+  | 56 => m.pc 0 6
+  | 57 => m.pc 1 0
+  | 58 => m.pc 1 1
+  | 59 => m.pc 1 2
+  | 60 => m.pc 1 3
+  | 61 => m.pc 1 4
+  | 62 => m.pc 1 5
+  | 63 => m.pc 1 6
+  | 64 => m.pc 2 0
+  | 65 => m.pc 2 1
+  | 66 => m.pc 2 2
+  | 67 => m.pc 2 3
+  | 68 => m.pc 2 4
+  | 69 => m.pc 2 5
+  | 70 => m.pc 2 6
+  | 71 => m.lc 0 0
+  | 72 => m.lc 0 1
+  | 73 => m.lc 0 2
+  | 74 => m.lc 0 3
+  | 75 => m.lc 0 4
+  | 76 => m.lc 0 5
+  | 77 => m.lc 0 6
+  | 78 => m.lc 1 0
+  | 79 => m.lc 1 1
+  | 80 => m.lc 1 2
+  | 81 => m.lc 1 3
+  | 82 => m.lc 1 4
+  | 83 => m.lc 1 5
+  | 84 => m.lc 1 6
+  | 85 => m.lc 2 0
+  | 86 => m.lc 2 1
+  | 87 => m.lc 2 2
+  | 88 => m.lc 2 3
+  | 89 => m.lc 2 4
+  | 90 => m.lc 2 5
+  | 91 => m.lc 2 6
+  | _ => False
+
+end Cached8101.SevenCore

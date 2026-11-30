@@ -1,0 +1,3 @@
+Replaying 436 new constants from 10 modules over P10ProfileCounts,P11Cover,P15MarkerCoverage,P15TypeCoverage,P21ActualRows,P21FamiliesFinalCompanion,P22Apply,P22ClearFringeCover,P22FastScan,P22MeterPrices,P23AtomCatalogue,P23DiscountCase,P24ThresholdCase,P7CrossMoments,TagBackupDestinations.
+Compiler-only helper omitted by the pinned kernel replay API: Cached8101.Cross.SparseEnergy.bestWith._unsafe_rec
+Kernel accepted all 435 logical declarations from 10 modules; 1 compiler-only helpers. Shared declarations compared: 0. Retained 10 input regions.

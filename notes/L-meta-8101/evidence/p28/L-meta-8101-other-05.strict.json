@@ -1,0 +1,38 @@
+{
+  "label": "other-05",
+  "finished": "2026-11-30T08:58:41+00:00",
+  "seconds": 47.806,
+  "rss_kib": 14159652,
+  "exit": 0,
+  "decls": 251,
+  "bases": [
+    "P22FastScan",
+    "P22MeterPrices",
+    "P22PhysicalCase",
+    "P23AtomCatalogue"
+  ],
+  "modules": [
+    "P28ExistingSquareK6P2Q2T000D5X4X3X4Base",
+    "P28ExistingSquareK6P2Q2T000D5X4X3X4Codes",
+    "P28ExistingSquareK6P2Q2T000D5X4X3X4CheckPart0",
+    "P28ExistingSquareK6P2Q2T000D5X4X3X4CheckPart1",
+    "P28ExistingSquareK6P2Q2T000D5X4X3X4CheckPart2",
+    "P28ExistingSquareK6P2Q2T000D5X4X3X4Checked"
+  ],
+  "oleans": {
+    "P28ExistingSquareK6P2Q2T000D5X4X3X4Base": "166421b95eff700eb7a725c6c27c90356b667a2e0d29507175f7d68a6fcaa6e9",
+    "P28ExistingSquareK6P2Q2T000D5X4X3X4Codes": "b94f408055d2af2cd1cd452be1839f2e45f2080543a4fbd4d049d9167c97fb36",
+    "P28ExistingSquareK6P2Q2T000D5X4X3X4CheckPart0": "f4dc1761768c9f9b3bea15889882ee128f583b3765d3501428c129ee193a03e9",
+    "P28ExistingSquareK6P2Q2T000D5X4X3X4CheckPart1": "a88b5545f5d42c1a114140c58130d00f821cf4b5179f5d0f662081be4addd81d",
+    "P28ExistingSquareK6P2Q2T000D5X4X3X4CheckPart2": "ee21bfdbce4372201b41fd54a72160523b8e610060fb7c26b19d3ebf991e0fd7",
+    "P28ExistingSquareK6P2Q2T000D5X4X3X4Checked": "ea75f3ba03f51b66be7f7b10ef14735b0caf159d0d8ebde0d701f608c31ef605"
+  },
+  "source_sha256": {
+    "P28ExistingSquareK6P2Q2T000D5X4X3X4Base": "ae05db3bed3cfa3ecc3b95a50355faf77b6101ceec592e36e20f004bfbb6a18d",
+    "P28ExistingSquareK6P2Q2T000D5X4X3X4Codes": "b20ce8de0c3d5bdeed27c377cada8b4aa7aa0d52bca92e9110ca3638d786fbe0",
+    "P28ExistingSquareK6P2Q2T000D5X4X3X4CheckPart0": "5d55062b6b8a995ad0625bb6077833928c751ecd59a8bfccde94f228c0037b70",
+    "P28ExistingSquareK6P2Q2T000D5X4X3X4CheckPart1": "fee6f66c2d650036df2bbb1cdeab307b4be26b27064c2f338d014d9fbca4bae7",
+    "P28ExistingSquareK6P2Q2T000D5X4X3X4CheckPart2": "db03f4878948732765ca656b935e3ff49ec47790ca7a09270e0e6b8ef9f6641a",
+    "P28ExistingSquareK6P2Q2T000D5X4X3X4Checked": "0a27c5bf11a4a6757a6fa96d5c5274ae20bd35cf5b238465b41666e1b49c9511"
+  }
+}

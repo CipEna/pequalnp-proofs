@@ -1,0 +1,85 @@
+{
+  "label": "batch-01",
+  "finished": "2026-11-30T05:16:45+00:00",
+  "seconds": 98.473,
+  "rss_kib": 14034380,
+  "exit": 0,
+  "modules": [
+    "P24SixTenD5X4X5X2Checked",
+    "P24SixTenD5X5X5X1Checked",
+    "P24SixTenD7X5X4X0Checked",
+    "P24SixTenD8X4X4X0Checked",
+    "P24SixTenD10X1X1X4Checked",
+    "P24SixTenD12X0X0X4Checked",
+    "P24SixTenD5X4X3X4Checked",
+    "P24SixTenD5X5X3X3Checked"
+  ],
+  "bases": [
+    "P22FastScan",
+    "P22MeterPrices",
+    "P22PhysicalCase",
+    "P23AtomCatalogue",
+    "P23DiscountCase"
+  ],
+  "row_endpoints": [
+    [
+      5,
+      4,
+      5,
+      2
+    ],
+    [
+      5,
+      5,
+      5,
+      1
+    ],
+    [
+      7,
+      5,
+      4,
+      0
+    ],
+    [
+      8,
+      4,
+      4,
+      0
+    ],
+    [
+      10,
+      1,
+      1,
+      4
+    ],
+    [
+      12,
+      0,
+      0,
+      4
+    ],
+    [
+      5,
+      4,
+      3,
+      4
+    ],
+    [
+      5,
+      5,
+      3,
+      3
+    ]
+  ],
+  "decls": 626,
+  "oleans": {
+    "P24SixTenD5X4X5X2Checked": "85ae619f7e1a382a32552730778cd02f4098e32b6cd3f631b5c89b842b2c946e",
+    "P24SixTenD5X5X5X1Checked": "4b8641a4607acf34aeb7a7c617b04ec771fdd3720a3f611f345a41566d1a985b",
+    "P24SixTenD7X5X4X0Checked": "a92cc9ed2c1487e52e2b4fffccf57393436ec6ca50c7b749eb2e8f5ef551c409",
+    "P24SixTenD8X4X4X0Checked": "7fab163a9402335a0648c320a1fba6cba9317e0e23d42642bd665653cb8ecc20",
+    "P24SixTenD10X1X1X4Checked": "e60f9267201bdee47f94518a5992e10099ddb849be74e3a5cb64f45f1f9a29b6",
+    "P24SixTenD12X0X0X4Checked": "4ab502c53bc6aa81d4e16a772f0a7fd3f88e6187cde40d5275e93ab4735465ee",
+    "P24SixTenD5X4X3X4Checked": "39b46f2bbf3e37747477e6a5ec254824db676c734a1a8c5f994a90c61967d929",
+    "P24SixTenD5X5X3X3Checked": "6e1210b120c4bbfe38bd67f89dc6ac3847262c3d29c51db641e26921a9eb83c1"
+  }
+}

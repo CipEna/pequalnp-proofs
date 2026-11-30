@@ -1,0 +1,36 @@
+{
+  "label": "batch-07",
+  "finished": "2026-11-30T05:32:38+00:00",
+  "seconds": 36.142,
+  "rss_kib": 14159316,
+  "exit": 0,
+  "modules": [
+    "P24SixTenD6X3X4X3Base",
+    "P24SixTenD6X3X4X3Codes",
+    "P24SixTenD6X3X4X3CheckPart0",
+    "P24SixTenD6X3X4X3CheckPart1",
+    "P24SixTenD6X3X4X3Checked"
+  ],
+  "bases": [
+    "P22FastScan",
+    "P22MeterPrices",
+    "P23AtomCatalogue",
+    "P24SpillCase"
+  ],
+  "row_endpoints": [
+    [
+      6,
+      3,
+      4,
+      3
+    ]
+  ],
+  "decls": 181,
+  "oleans": {
+    "P24SixTenD6X3X4X3Base": "ef7609d14f8e75cc4d5f51a1108b83f3c15e9eac9d4e223b706370fc4e17a683",
+    "P24SixTenD6X3X4X3Codes": "1b1aa1b4f697576353dca75869990ff2554feff42fd5f5100f4cf739dc4f8562",
+    "P24SixTenD6X3X4X3CheckPart0": "63b6e37f48780ed181f2a05b027e8ec6325f9dfa68bf947511faa3700d1c9df9",
+    "P24SixTenD6X3X4X3CheckPart1": "b46ad8ef52b617a85e7d8e6337cc91f7b7541919718baff8418b13047c41cbfe",
+    "P24SixTenD6X3X4X3Checked": "debfe33cf42996ec53c64850f6f617ac74f86270f98683581549413de1eec12f"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "label": "seven-coverage",
+  "finished": "2026-11-30T05:48:32+00:00",
+  "seconds": 268.893,
+  "rss_kib": 14508788,
+  "exit": 0,
+  "decls": 493,
+  "bases": [
+    "P11Cover",
+    "P15MarkerCoverage",
+    "P15TypeCoverage",
+    "P21FamiliesFinalCompanion",
+    "P22Apply",
+    "P22ClearFringeCover"
+  ],
+  "modules": [
+    "P21Table9X10K7P2Q2",
+    "P21Typed9X10K7P2Q2",
+    "P21Marker9X10K7P2Q2",
+    "P27SevenTenCoverage"
+  ],
+  "oleans": {
+    "P21Table9X10K7P2Q2": "e7ec56746e4823c5a46ab19c35c40f79314fe6a594207728d9661ddb8a89f3c7",
+    "P21Typed9X10K7P2Q2": "1198e5efc0faf8be32dbb4f3e1e192eebaded525720b358071fb3d3cb30b8695",
+    "P21Marker9X10K7P2Q2": "9889d56cb02811757c2e7d15962cc32923a2a53cce0ccd0973608b387efe4a86",
+    "P27SevenTenCoverage": "c62674f735523b38eb0c37a149def73a84eeb889a086c6e36a24c59cf171b641"
+  },
+  "source_sha256": {
+    "P21Table9X10K7P2Q2": "d6ed2d797ddeb77de7088a4ee67294b578305d217aca155b45b5775afefd1add",
+    "P21Typed9X10K7P2Q2": "f3493869db8d0415079d2a2333f5c4a359c91a1f81422832e46e5747c214b3da",
+    "P21Marker9X10K7P2Q2": "92575d88117e188e1450651250d82c34404b232f344e100c5b40b608c15ea3a5",
+    "P27SevenTenCoverage": "468761228938cfb9e76790fd665ec5b622ef02e93f603627615a4d5259a7a4d7"
+  }
+}

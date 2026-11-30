@@ -1,0 +1,38 @@
+{
+  "label": "other-07",
+  "finished": "2026-11-30T09:04:13+00:00",
+  "seconds": 46.012,
+  "rss_kib": 14165708,
+  "exit": 0,
+  "decls": 249,
+  "bases": [
+    "P22FastScan",
+    "P22MeterPrices",
+    "P22PhysicalCase",
+    "P23AtomCatalogue"
+  ],
+  "modules": [
+    "P28ExistingSquareK6P2Q2T000D5X5X3X3Base",
+    "P28ExistingSquareK6P2Q2T000D5X5X3X3Codes",
+    "P28ExistingSquareK6P2Q2T000D5X5X3X3CheckPart0",
+    "P28ExistingSquareK6P2Q2T000D5X5X3X3CheckPart1",
+    "P28ExistingSquareK6P2Q2T000D5X5X3X3CheckPart2",
+    "P28ExistingSquareK6P2Q2T000D5X5X3X3Checked"
+  ],
+  "oleans": {
+    "P28ExistingSquareK6P2Q2T000D5X5X3X3Base": "fc300e1ebaa4728a66a63f427e012848a5acc6d8ef7b7a9fd6222d058a6efacf",
+    "P28ExistingSquareK6P2Q2T000D5X5X3X3Codes": "980d7f72e03fcb593c07eb2ec2fa33d5c3713ec9a0a6ec551dece0b5a5777f7b",
+    "P28ExistingSquareK6P2Q2T000D5X5X3X3CheckPart0": "e416150e79a7e35e555692a0858a3b76dd4b7898904bde7f6cd000d3bd2eafdc",
+    "P28ExistingSquareK6P2Q2T000D5X5X3X3CheckPart1": "bd488ddab83115b1ce7f280df7b7298e2b61ae5f3c4de7a5177bc95ac9ecf868",
+    "P28ExistingSquareK6P2Q2T000D5X5X3X3CheckPart2": "a5c7256fb5694bf05ad878bd8a51db9686c563cd8650aba9573c9e9799450d5b",
+    "P28ExistingSquareK6P2Q2T000D5X5X3X3Checked": "eb354ef68dceb2b167966806b3693ce1e913588257e4526bc1b8c3ec5b62855b"
+  },
+  "source_sha256": {
+    "P28ExistingSquareK6P2Q2T000D5X5X3X3Base": "d8fb73c0379e5976f476f0c496badd5a3f9ed5dcfe55c8877f80d665c0e62de7",
+    "P28ExistingSquareK6P2Q2T000D5X5X3X3Codes": "dc1b5af8f39a61cffcbbfd046f89ab1edb5c573be57940740952bbe5ab6fcd6a",
+    "P28ExistingSquareK6P2Q2T000D5X5X3X3CheckPart0": "143b978efa89ce6a56bcc45323dfbf2eb3df5dbe522e98f9c484e54144e80938",
+    "P28ExistingSquareK6P2Q2T000D5X5X3X3CheckPart1": "6f629a75c1292c9004fcd6b2803f7607780e5f94c60c88689d81a73d82f60809",
+    "P28ExistingSquareK6P2Q2T000D5X5X3X3CheckPart2": "443dad1454f6d97810b9a77bf1be4c9f314af4437d28044d329d55a843e93a70",
+    "P28ExistingSquareK6P2Q2T000D5X5X3X3Checked": "829f5f7ff1ddc8d23e32fa339e38ee030c8c2961d94950009d8a8de4fd44a55e"
+  }
+}

@@ -1,0 +1,14 @@
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.feat.eq_1, P28ExistingSquareK6P2Q2T000D4X7X5X0Checked.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.negLaw.eq_1, P28ExistingSquareK6P2Q2T000D4X7X5X0Checked.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.feat.eq_1, P28ExistingSquareK6P2Q2T000D5X3X3X5Checked.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.negLaw.eq_1, P28ExistingSquareK6P2Q2T000D5X3X3X5Checked.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.feat.eq_1, P28ExistingSquareK6P2Q2T000D5X3X4X4CheckPart0.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.negLaw.eq_1, P28ExistingSquareK6P2Q2T000D5X3X4X4CheckPart0.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.feat.eq_1, P28ExistingSquareK6P2Q2T000D5X3X4X4CheckPart1.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.negLaw.eq_1, P28ExistingSquareK6P2Q2T000D5X3X4X4CheckPart1.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.feat.eq_1, P28ExistingSquareK6P2Q2T000D5X3X4X4CheckPart2.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.negLaw.eq_1, P28ExistingSquareK6P2Q2T000D5X3X4X4CheckPart2.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.feat.eq_1, P28ExistingSquareK6P2Q2T000D5X3X4X4CheckPart3.
+Identical compiled declaration from another module verified: Cached8101.Cross.BlockBudget.Front21.negLaw.eq_1, P28ExistingSquareK6P2Q2T000D5X3X4X4CheckPart3.
+Replaying 617 new constants from 10 modules over P22FastScan,P22MeterPrices,P22PhysicalCase,P23AtomCatalogue,P23DiscountCase.
+Kernel accepted all 605 logical declarations from 10 modules; 0 compiler-only helpers. Shared declarations compared: 12. Retained 10 input regions.

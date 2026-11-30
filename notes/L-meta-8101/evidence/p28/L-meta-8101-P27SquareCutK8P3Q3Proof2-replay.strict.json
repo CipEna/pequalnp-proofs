@@ -1,0 +1,30 @@
+{
+  "label": "P27SquareCutK8P3Q3Proof2-replay",
+  "finished": "2026-11-30T07:43:25+00:00",
+  "seconds": 43.7,
+  "rss_kib": 13933592,
+  "exit": 0,
+  "decls": 306,
+  "bases": [
+    "P11Cover",
+    "P15MarkerCoverage",
+    "P21FamiliesFinalCompanion",
+    "P22Apply",
+    "P22ClearFringeCover",
+    "P22FastScan",
+    "P22MeterPrices",
+    "P22PhysicalCase",
+    "P23AtomCatalogue",
+    "P23DiscountCase",
+    "P24ThresholdCase"
+  ],
+  "modules": [
+    "P27SquareCutK8P3Q3Proof2"
+  ],
+  "oleans": {
+    "P27SquareCutK8P3Q3Proof2": "abd6262a972682ac55fdc6ef093e6fb94941c846e8bf9eae8e7bcfb90c9ae175"
+  },
+  "source_sha256": {
+    "P27SquareCutK8P3Q3Proof2": "a144845a8c0d9795d8a1ffc6270ab7de4b340f86e452acb653253dd87c5708e8"
+  }
+}

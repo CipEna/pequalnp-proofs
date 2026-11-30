@@ -1,0 +1,55 @@
+{
+  "label": "six-integration",
+  "finished": "2026-11-30T05:43:58+00:00",
+  "seconds": 6.86,
+  "rss_kib": 13803056,
+  "exit": 0,
+  "decls": 9,
+  "bases": [
+    "P24SixTenCoverage",
+    "P24SixTenD10X1X1X4Checked",
+    "P24SixTenD12X0X0X4Checked",
+    "P24SixTenD5X4X3X4Checked",
+    "P24SixTenD5X4X4X3Checked",
+    "P24SixTenD5X4X5X2Checked",
+    "P24SixTenD5X5X3X3Checked",
+    "P24SixTenD5X5X4X2Checked",
+    "P24SixTenD5X5X5X1Checked",
+    "P24SixTenD5X6X3X2Checked",
+    "P24SixTenD5X6X4X1Checked",
+    "P24SixTenD5X6X5X0Checked",
+    "P24SixTenD5X7X4X0Checked",
+    "P24SixTenD6X3X3X4Checked",
+    "P24SixTenD6X3X4X3Checked",
+    "P24SixTenD6X3X5X2Checked",
+    "P24SixTenD6X4X3X3Checked",
+    "P24SixTenD6X4X4X2Checked",
+    "P24SixTenD6X4X5X1Checked",
+    "P24SixTenD6X4X6X0Checked",
+    "P24SixTenD6X5X3X2Checked",
+    "P24SixTenD6X5X4X1Checked",
+    "P24SixTenD6X5X5X0Checked",
+    "P24SixTenD6X6X4X0Checked",
+    "P24SixTenD7X3X3X3Checked",
+    "P24SixTenD7X3X4X2Checked",
+    "P24SixTenD7X4X3X2Checked",
+    "P24SixTenD7X4X4X1Checked",
+    "P24SixTenD7X4X5X0Checked",
+    "P24SixTenD7X5X4X0Checked",
+    "P24SixTenD8X2X2X4Checked",
+    "P24SixTenD8X3X2X3Checked",
+    "P24SixTenD8X3X3X2Checked",
+    "P24SixTenD8X4X4X0Checked",
+    "P24TenNoThree",
+    "P24ThresholdCase"
+  ],
+  "modules": [
+    "P27SixTen"
+  ],
+  "oleans": {
+    "P27SixTen": "f2d0de6b7b67f993b85466ec23473712fcabfd128c6b3db2911792781037e7ab"
+  },
+  "source_sha256": {
+    "P27SixTen": "247cf0b793b95d57f5b03b6771d468c6399afba1bfc3e92492becff1aa5c0f78"
+  }
+}

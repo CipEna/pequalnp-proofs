@@ -1,0 +1,51 @@
+{
+  "label": "other-04",
+  "finished": "2026-11-30T08:56:12+00:00",
+  "seconds": 104.431,
+  "rss_kib": 14165576,
+  "exit": 0,
+  "decls": 605,
+  "bases": [
+    "P22FastScan",
+    "P22MeterPrices",
+    "P22PhysicalCase",
+    "P23AtomCatalogue",
+    "P23DiscountCase"
+  ],
+  "modules": [
+    "P28ExistingSquareK6P2Q2T000D4X6X6X0Checked",
+    "P28ExistingSquareK6P2Q2T000D4X7X5X0Checked",
+    "P28ExistingSquareK6P2Q2T000D5X3X3X5Checked",
+    "P28ExistingSquareK6P2Q2T000D5X3X4X4Base",
+    "P28ExistingSquareK6P2Q2T000D5X3X4X4Codes",
+    "P28ExistingSquareK6P2Q2T000D5X3X4X4CheckPart0",
+    "P28ExistingSquareK6P2Q2T000D5X3X4X4CheckPart1",
+    "P28ExistingSquareK6P2Q2T000D5X3X4X4CheckPart2",
+    "P28ExistingSquareK6P2Q2T000D5X3X4X4CheckPart3",
+    "P28ExistingSquareK6P2Q2T000D5X3X4X4Checked"
+  ],
+  "oleans": {
+    "P28ExistingSquareK6P2Q2T000D4X6X6X0Checked": "9a605814d253a926a25d7ada8664b757b1185bc0c3cfe7bc8a080ef109f9899c",
+    "P28ExistingSquareK6P2Q2T000D4X7X5X0Checked": "f3105a35a326ce6d5758be829288221c8956471aef85e4afe36d6fac71d5a790",
+    "P28ExistingSquareK6P2Q2T000D5X3X3X5Checked": "7370a2e3906617e065952cf9d0f23d9dead9adb917a37c220dde8682733c6dcb",
+    "P28ExistingSquareK6P2Q2T000D5X3X4X4Base": "18441f5d9a9c071344f2de1a479f39523ccf56178c163bd62576d8aa2175004b",
+    "P28ExistingSquareK6P2Q2T000D5X3X4X4Codes": "2b62da7ef6d2716ec3ec56806069197739100e7e607930b9f754c220464daeea",
+    "P28ExistingSquareK6P2Q2T000D5X3X4X4CheckPart0": "75b4d2a9a97353d7372a4722ee1daae181925e3c486c06a522e69bb4eaf07b8f",
+    "P28ExistingSquareK6P2Q2T000D5X3X4X4CheckPart1": "7f0f0e5448d118c91ca38c484090cf3135f94eb4edd93a0d6230bd28da00b131",
+    "P28ExistingSquareK6P2Q2T000D5X3X4X4CheckPart2": "593b355c9c633ab43c01d98ad51f8061c6d64c543b28458fb71ca99251a6daeb",
+    "P28ExistingSquareK6P2Q2T000D5X3X4X4CheckPart3": "949662cd4edc339c7cbf7416e1867ab09d35b705716fa8cbd721548676e72d15",
+    "P28ExistingSquareK6P2Q2T000D5X3X4X4Checked": "c5aeb34bacebfe65dc2e653bebfeaa60b8b00f0c9f58823f9cbd9d2cb977cd68"
+  },
+  "source_sha256": {
+    "P28ExistingSquareK6P2Q2T000D4X6X6X0Checked": "9d1e803e776d0ceb0da57a036b6cd1d1fdcafbe98894cbbe1c64597edcfc1da8",
+    "P28ExistingSquareK6P2Q2T000D4X7X5X0Checked": "c27317120452b0453c161aba25851b9a2a5c7ef33d48550deca9859d595b0588",
+    "P28ExistingSquareK6P2Q2T000D5X3X3X5Checked": "caf4f926a62720ff02543aad1daef4ddd4c0bec04a2c10c12434f377a35027f3",
+    "P28ExistingSquareK6P2Q2T000D5X3X4X4Base": "1ff92553da2516c98ca50e73e4b868ebfeabe1a048eedb7bc3a956078f7beb76",
+    "P28ExistingSquareK6P2Q2T000D5X3X4X4Codes": "b6cb88bcc14bf53ab1cf7224e37321088341929ef1a238e36b24d5bb2b215a54",
+    "P28ExistingSquareK6P2Q2T000D5X3X4X4CheckPart0": "b21a1ada1303e678a614689f53a6b996066fd7955fe848ed009625a3e35c6fce",
+    "P28ExistingSquareK6P2Q2T000D5X3X4X4CheckPart1": "ad2a6c64aaef2f69fda31a11979de844f4e3740ba9869143dbb6260bf012bb8b",
+    "P28ExistingSquareK6P2Q2T000D5X3X4X4CheckPart2": "e669f36ab5939b16a9aba9314bf31af1ab92c24b3aaf10614ec68223d2f7366c",
+    "P28ExistingSquareK6P2Q2T000D5X3X4X4CheckPart3": "c8f750a37e4dffbba96ead578e31d3a69796fb0929fd2183a6d1e331a0f939b1",
+    "P28ExistingSquareK6P2Q2T000D5X3X4X4Checked": "4832a3538d5bd99504ece8605e994d4aafb256b55689607424d958de6044b89f"
+  }
+}

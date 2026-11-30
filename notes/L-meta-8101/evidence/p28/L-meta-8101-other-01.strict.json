@@ -1,0 +1,25 @@
+{
+  "label": "other-01",
+  "finished": "2026-11-30T08:39:57+00:00",
+  "seconds": 256.12,
+  "rss_kib": 14742908,
+  "exit": 0,
+  "decls": 311,
+  "bases": [
+    "P11Cover",
+    "P15MarkerCoverage",
+    "P21FamiliesFinalCompanion",
+    "P22Apply",
+    "P22ClearFringeCover",
+    "P24ThresholdCase"
+  ],
+  "modules": [
+    "P28KnownRowsK6"
+  ],
+  "oleans": {
+    "P28KnownRowsK6": "35260671eac71485e4bdfe2fee6b224d891af64ca70e716c8778b7517a0a55af"
+  },
+  "source_sha256": {
+    "P28KnownRowsK6": "af772d19b297a631bcc5b795c2ed48fdf30a3cd41827345349729334f4c94657"
+  }
+}

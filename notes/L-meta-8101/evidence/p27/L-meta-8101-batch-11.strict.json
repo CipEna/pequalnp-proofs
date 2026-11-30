@@ -1,0 +1,39 @@
+{
+  "label": "batch-11",
+  "finished": "2026-11-30T05:43:38+00:00",
+  "seconds": 62.737,
+  "rss_kib": 14224956,
+  "exit": 0,
+  "modules": [
+    "P24SixTenD7X3X3X3CheckPart6",
+    "P24SixTenD7X3X3X3CheckPart7",
+    "P24SixTenD7X3X3X3CheckPart8",
+    "P24SixTenD7X3X3X3CheckPart9",
+    "P24SixTenD7X3X3X3Checked"
+  ],
+  "bases": [
+    "P24SixTenD7X3X3X3CheckPart0",
+    "P24SixTenD7X3X3X3CheckPart1",
+    "P24SixTenD7X3X3X3CheckPart2",
+    "P24SixTenD7X3X3X3CheckPart3",
+    "P24SixTenD7X3X3X3CheckPart4",
+    "P24SixTenD7X3X3X3CheckPart5",
+    "P24SixTenD7X3X3X3Codes"
+  ],
+  "row_endpoints": [
+    [
+      7,
+      3,
+      3,
+      3
+    ]
+  ],
+  "decls": 267,
+  "oleans": {
+    "P24SixTenD7X3X3X3CheckPart6": "630976b37646a3c776c4b153ceba715196e430fbcd0404023e034336df52fd83",
+    "P24SixTenD7X3X3X3CheckPart7": "7ed13be212a4fa9bc9ffac983350e8805c628142e2a51c25c4953defef4bbace",
+    "P24SixTenD7X3X3X3CheckPart8": "b2b6604c4501ca9776b351faa1a8ab1f83479a02be75e64357c08974090cb82a",
+    "P24SixTenD7X3X3X3CheckPart9": "ee4ac0a9e02d51a5ff148876615e366e2461af3e3926d5eac91708d67a339953",
+    "P24SixTenD7X3X3X3Checked": "05c673a04ea2e54321aa956395ec50c46db920f0589db4868efb28a0ca72387b"
+  }
+}
